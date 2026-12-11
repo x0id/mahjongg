@@ -1,0 +1,474 @@
+{
+ "tilesets": [
+  {
+   "id": "default",
+   "name": "Default",
+   "file": "data/tilesets/default.svg",
+   "w": 96,
+   "h": 116,
+   "fw": 69,
+   "fh": 89,
+   "lvx": 12,
+   "lvy": 12
+  },
+  {
+   "id": "alphabet",
+   "name": "Alphabet",
+   "file": "data/tilesets/alphabet.svg",
+   "w": 231,
+   "h": 283,
+   "fw": 173,
+   "fh": 211,
+   "lvx": 28,
+   "lvy": 32
+  },
+  {
+   "id": "egypt",
+   "name": "Ancient Egyptians",
+   "file": "data/tilesets/egypt.svg",
+   "w": 96,
+   "h": 116,
+   "fw": 69,
+   "fh": 89,
+   "lvx": 12,
+   "lvy": 12
+  },
+  {
+   "id": "classic",
+   "name": "Classic",
+   "file": "data/tilesets/classic.svg",
+   "w": 90,
+   "h": 114,
+   "fw": 69,
+   "fh": 95,
+   "lvx": 10,
+   "lvy": 10
+  },
+  {
+   "id": "jade",
+   "name": "Imperial Jade",
+   "file": "data/tilesets/jade.svg",
+   "w": 93,
+   "h": 98,
+   "fw": 71,
+   "fh": 86,
+   "lvx": 12,
+   "lvy": 12
+  },
+  {
+   "id": "traditional",
+   "name": "Traditional",
+   "file": "data/tilesets/traditional.svg",
+   "w": 96,
+   "h": 116,
+   "fw": 69,
+   "fh": 89,
+   "lvx": 12,
+   "lvy": 12
+  }
+ ],
+ "backgrounds": [
+  {
+   "id": "default",
+   "name": "Default",
+   "file": "data/backgrounds/default.svg",
+   "tiled": true,
+   "tw": 50,
+   "th": 70
+  },
+  {
+   "id": "chinese_landscape",
+   "name": "Chinese Landscape",
+   "file": "data/backgrounds/chinese_landscape.svg",
+   "tiled": false
+  },
+  {
+   "id": "egyptian",
+   "name": "Egyptian",
+   "file": "data/backgrounds/egyptian.svg",
+   "tiled": false
+  },
+  {
+   "id": "wood_light",
+   "name": "Light Wood",
+   "file": "data/backgrounds/wood_light.svg",
+   "tiled": true,
+   "tw": 205,
+   "th": 180
+  },
+  {
+   "id": "color_plain",
+   "name": "Plain Color",
+   "tiled": false,
+   "color": "#2e5a3a"
+  },
+  {
+   "id": "summerfield",
+   "name": "Summer Field",
+   "file": "data/backgrounds/summerfield.svg",
+   "tiled": false
+  }
+ ],
+ "layouts": [
+  {
+   "id": "default",
+   "name": "Default",
+   "count": 144
+  },
+  {
+   "id": "4_winds",
+   "name": "4 Winds",
+   "count": 128
+  },
+  {
+   "id": "alien",
+   "name": "Alien",
+   "count": 152
+  },
+  {
+   "id": "altar",
+   "name": "Altar",
+   "count": 144
+  },
+  {
+   "id": "arena",
+   "name": "Arena",
+   "count": 144
+  },
+  {
+   "id": "arrow",
+   "name": "Arrow",
+   "count": 144
+  },
+  {
+   "id": "atlantis",
+   "name": "Atlantis",
+   "count": 132
+  },
+  {
+   "id": "aztec",
+   "name": "Aztec",
+   "count": 142
+  },
+  {
+   "id": "balance",
+   "name": "Balance",
+   "count": 144
+  },
+  {
+   "id": "bat",
+   "name": "Bat",
+   "count": 144
+  },
+  {
+   "id": "bug",
+   "name": "Bug",
+   "count": 144
+  },
+  {
+   "id": "castle",
+   "name": "Castle",
+   "count": 156
+  },
+  {
+   "id": "castle2",
+   "name": "Castle View",
+   "count": 146
+  },
+  {
+   "id": "cat",
+   "name": "Cat",
+   "count": 144
+  },
+  {
+   "id": "chains",
+   "name": "Chains",
+   "count": 120
+  },
+  {
+   "id": "checkered",
+   "name": "Checkered",
+   "count": 144
+  },
+  {
+   "id": "chip",
+   "name": "Chip",
+   "count": 144
+  },
+  {
+   "id": "clubs",
+   "name": "Clubs",
+   "count": 74
+  },
+  {
+   "id": "columns",
+   "name": "Columns",
+   "count": 144
+  },
+  {
+   "id": "crab",
+   "name": "Crab",
+   "count": 144
+  },
+  {
+   "id": "cross",
+   "name": "Cross",
+   "count": 222
+  },
+  {
+   "id": "dragon",
+   "name": "Dragon",
+   "count": 144
+  },
+  {
+   "id": "eagle",
+   "name": "Eagle",
+   "count": 144
+  },
+  {
+   "id": "enterprise",
+   "name": "Enterprise",
+   "count": 144
+  },
+  {
+   "id": "explosion",
+   "name": "Explosion",
+   "count": 138
+  },
+  {
+   "id": "flowers",
+   "name": "Flowers",
+   "count": 144
+  },
+  {
+   "id": "future",
+   "name": "Future",
+   "count": 144
+  },
+  {
+   "id": "galaxy",
+   "name": "Galaxy",
+   "count": 140
+  },
+  {
+   "id": "garden",
+   "name": "Garden",
+   "count": 144
+  },
+  {
+   "id": "girl",
+   "name": "Girl",
+   "count": 178
+  },
+  {
+   "id": "glade",
+   "name": "Glade",
+   "count": 144
+  },
+  {
+   "id": "grid",
+   "name": "Grid",
+   "count": 134
+  },
+  {
+   "id": "helios",
+   "name": "Helios",
+   "count": 144
+  },
+  {
+   "id": "hole",
+   "name": "Hole",
+   "count": 208
+  },
+  {
+   "id": "inner_circle",
+   "name": "Inner Circle",
+   "count": 144
+  },
+  {
+   "id": "key",
+   "name": "Key",
+   "count": 130
+  },
+  {
+   "id": "km",
+   "name": "KM",
+   "count": 144
+  },
+  {
+   "id": "labyrinth",
+   "name": "Labyrinth",
+   "count": 110
+  },
+  {
+   "id": "mask",
+   "name": "Mask",
+   "count": 168
+  },
+  {
+   "id": "maya",
+   "name": "Maya",
+   "count": 144
+  },
+  {
+   "id": "maze",
+   "name": "Maze",
+   "count": 194
+  },
+  {
+   "id": "mesh",
+   "name": "Mesh",
+   "count": 144
+  },
+  {
+   "id": "moth",
+   "name": "Moth",
+   "count": 144
+  },
+  {
+   "id": "order",
+   "name": "Order",
+   "count": 144
+  },
+  {
+   "id": "pattern",
+   "name": "Pattern",
+   "count": 144
+  },
+  {
+   "id": "penta",
+   "name": "Penta",
+   "count": 130
+  },
+  {
+   "id": "pillars",
+   "name": "Pillars",
+   "count": 118
+  },
+  {
+   "id": "pirates",
+   "name": "Pirates",
+   "count": 144
+  },
+  {
+   "id": "pyramid",
+   "name": "Pyramid",
+   "count": 204
+  },
+  {
+   "id": "rocket",
+   "name": "Rocket",
+   "count": 144
+  },
+  {
+   "id": "shield",
+   "name": "Shield",
+   "count": 144
+  },
+  {
+   "id": "spider",
+   "name": "Spider",
+   "count": 144
+  },
+  {
+   "id": "squares",
+   "name": "Squares",
+   "count": 144
+  },
+  {
+   "id": "squaring",
+   "name": "Squaring",
+   "count": 144
+  },
+  {
+   "id": "stax",
+   "name": "Stacks",
+   "count": 164
+  },
+  {
+   "id": "stadion",
+   "name": "Stadion",
+   "count": 128
+  },
+  {
+   "id": "stairs",
+   "name": "Stairs",
+   "count": 144
+  },
+  {
+   "id": "star",
+   "name": "Star",
+   "count": 122
+  },
+  {
+   "id": "star_ship",
+   "name": "Star Ship",
+   "count": 144
+  },
+  {
+   "id": "swirl",
+   "name": "Swirl",
+   "count": 122
+  },
+  {
+   "id": "temple",
+   "name": "Temple",
+   "count": 144
+  },
+  {
+   "id": "the_door",
+   "name": "The Door",
+   "count": 144
+  },
+  {
+   "id": "theatre",
+   "name": "Theatre",
+   "count": 154
+  },
+  {
+   "id": "time_tunnel",
+   "name": "Time Tunnel",
+   "count": 144
+  },
+  {
+   "id": "tomb",
+   "name": "Tomb",
+   "count": 144
+  },
+  {
+   "id": "totem",
+   "name": "Totem",
+   "count": 114
+  },
+  {
+   "id": "tower",
+   "name": "Tower",
+   "count": 228
+  },
+  {
+   "id": "triangle",
+   "name": "Triangle",
+   "count": 190
+  },
+  {
+   "id": "up&down",
+   "name": "Up&Down",
+   "count": 222
+  },
+  {
+   "id": "Vi",
+   "name": "Vi",
+   "count": 144
+  },
+  {
+   "id": "well",
+   "name": "Well",
+   "count": 144
+  },
+  {
+   "id": "X_shaped",
+   "name": "X-shaped",
+   "count": 134
+  }
+ ]
+}

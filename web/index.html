@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Mahjongg</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mahjongg">
+<meta name="theme-color" content="#1d2b22">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="bar">
+    <div class="group">
+      <button id="btn-menu" class="icon" title="Settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div id="title">
+        <span id="layout-name">Mahjongg</span>
+        <span id="game-no"></span>
+      </div>
+    </div>
+    <div id="stats">
+      <span><b id="st-tiles">0</b> tiles</span>
+      <span><b id="st-moves">0</b> moves</span>
+      <span id="st-time">0:00</span>
+    </div>
+    <div class="group">
+      <button id="btn-undo" class="icon" title="Undo (⌘Z)" aria-label="Undo">
+        <svg viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>
+      </button>
+      <button id="btn-redo" class="icon" title="Redo (⇧⌘Z)" aria-label="Redo">
+        <svg viewBox="0 0 24 24"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg>
+      </button>
+      <button id="btn-hint" class="icon" title="Hint (H)" aria-label="Hint">
+        <svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg>
+      </button>
+      <button id="btn-shuffle" class="icon" title="Shuffle (S)" aria-label="Shuffle">
+        <svg viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+      </button>
+      <button id="btn-new" class="text" title="New game (N)">New</button>
+    </div>
+  </header>
+  <main id="board-wrap">
+    <canvas id="board"></canvas>
+    <div id="loading">Loading…</div>
+    <div id="overlay" hidden>
+      <div class="card">
+        <h2 id="ov-title"></h2>
+        <p id="ov-text"></p>
+        <div class="actions" id="ov-actions"></div>
+      </div>
+    </div>
+    <div id="toast" hidden></div>
+  </main>
+</div>
+
+<dialog id="settings">
+  <form method="dialog">
+    <h2>Settings</h2>
+    <label>Layout
+      <select id="sel-layout"></select>
+    </label>
+    <label>Tiles
+      <select id="sel-tileset"></select>
+    </label>
+    <label>Background
+      <select id="sel-background"></select>
+    </label>
+    <label class="check">
+      <input type="checkbox" id="chk-dim"> Dim blocked tiles
+    </label>
+    <label>Game number
+      <span class="row"><input id="inp-game" type="number" inputmode="numeric" min="1" max="999999"><button type="button" id="btn-play-no">Play</button></span>
+    </label>
+    <div class="actions">
+      <button type="button" id="btn-restart">Restart this game</button>
+      <button value="close" class="primary">Done</button>
+    </div>
+    <p class="credit">Layouts and artwork from KDE’s KMahjongg / libkmahjongg (GPL-2.0-or-later).</p>
+  </form>
+</dialog>
+
+<div id="svg-host" aria-hidden="true"></div>
+<script src="app.js"></script>
+</body>
+</html>
